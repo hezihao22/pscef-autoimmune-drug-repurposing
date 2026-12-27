@@ -1,0 +1,58 @@
+[
+  {
+    "disease": "Disease::MONDO:0005100",
+    "name": "systemic sclerosis",
+    "all_drugs": 4477,
+    "known_positives": 9,
+    "path_drugs": 251,
+    "path_positives": 3
+  },
+  {
+    "disease": "Disease::MONDO:0006594",
+    "name": "pemphigus",
+    "all_drugs": 4477,
+    "known_positives": 11,
+    "path_drugs": 66,
+    "path_positives": 1
+  },
+  {
+    "disease": "Disease::MONDO:0009688",
+    "name": "myasthenia gravis",
+    "all_drugs": 4477,
+    "known_positives": 6,
+    "path_drugs": 257,
+    "path_positives": 1
+  },
+  {
+    "disease": "Disease::MONDO:0010138",
+    "name": "thyrotoxicosis",
+    "all_drugs": 4477,
+    "known_positives": 4,
+    "path_drugs": 0,
+    "path_positives": 0
+  },
+  {
+    "disease": "Disease::MONDO:0015614",
+    "name": "dermatitis herpetiformis",
+    "all_drugs": 4477,
+    "known_positives": 10,
+    "path_drugs": 9,
+    "path_positives": 0
+  },
+  {
+    "disease": "Disease::MONDO:0020108",
+    "name": "autoimmune hemolytic anemia",
+    "all_drugs": 4477,
+    "known_positives": 5,
+    "path_drugs": 4,
+    "path_positives": 0
+  },
+  {
+    "disease": "Disease::MONDO:0043789",
+    "name": "serum sickness",
+    "all_drugs": 4477,
+    "known_positives": 9,
+    "path_drugs": 0,
+    "path_positives": 0
+  }
+]

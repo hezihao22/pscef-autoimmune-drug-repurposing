@@ -2,8 +2,10 @@ __pycache__/
 *.pyc
 .env
 .venv/
+.secrets/
 experiments_v3/vendor/
 experiments_v3/work/
+experiments_r2/work/
 data/
 *.npz
 *.gz

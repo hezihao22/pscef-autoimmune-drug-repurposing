@@ -1,0 +1,7 @@
+disease,disease_name,A_DiseaseModifying_or_PrimarySpecific,B_AntiInflammatory_or_Symptomatic,C_Complication_or_Adjunct,Total
+Disease::MONDO:0005147,type 1 diabetes mellitus,8,0,1,9
+Disease::MONDO:0005301,multiple sclerosis,9,8,0,17
+Disease::MONDO:0005306,ankylosing spondylitis,5,21,2,28
+Disease::MONDO:0007915,systemic lupus erythematosus,7,11,1,19
+Disease::MONDO:0008383,rheumatoid arthritis,13,33,3,49
+Disease::MONDO:0011849,psoriatic arthritis,11,10,1,22

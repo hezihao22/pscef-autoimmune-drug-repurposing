@@ -1,0 +1,60 @@
+{
+  "external7_default": {
+    "total_pairs": 31339,
+    "positives": 54,
+    "path_covered_pairs": 587,
+    "path_covered_positives": 5,
+    "reused_from_v3_cache": 0,
+    "new_items_requiring_inference": 31339
+  },
+  "main6_graph_removed": {
+    "total_pairs": 26862,
+    "positives": 144,
+    "path_covered_pairs": 0,
+    "path_covered_positives": 0,
+    "reused_from_v3_cache": 22788,
+    "new_items_requiring_inference": 4074
+  },
+  "main6_bare_names": {
+    "total_pairs": 26862,
+    "positives": 144,
+    "path_covered_pairs": 0,
+    "path_covered_positives": 0,
+    "reused_from_v3_cache": 0,
+    "new_items_requiring_inference": 26862
+  },
+  "main6_static_drkg": {
+    "total_pairs": 26862,
+    "positives": 144,
+    "path_covered_pairs": 2369,
+    "path_covered_positives": 88,
+    "reused_from_v3_cache": 24395,
+    "new_items_requiring_inference": 2467
+  },
+  "main6_hub_penalized": {
+    "total_pairs": 26862,
+    "positives": 144,
+    "path_covered_pairs": 4074,
+    "path_covered_positives": 109,
+    "reused_from_v3_cache": 25776,
+    "new_items_requiring_inference": 1086
+  },
+  "main6_budget_1path": {
+    "total_pairs": 26862,
+    "positives": 144,
+    "path_covered_pairs": 4074,
+    "path_covered_positives": 109,
+    "reused_from_v3_cache": 25333,
+    "new_items_requiring_inference": 1529
+  },
+  "main6_budget_5paths": {
+    "total_pairs": 26862,
+    "positives": 144,
+    "path_covered_pairs": 4074,
+    "path_covered_positives": 109,
+    "reused_from_v3_cache": 26460,
+    "new_items_requiring_inference": 402
+  },
+  "total_unique_new_texts_for_qwen_embedding": 65507,
+  "total_unique_new_texts_for_deepseek_scoring": 36175
+}

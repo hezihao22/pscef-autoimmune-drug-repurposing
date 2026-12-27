@@ -1,0 +1,11 @@
+method,AP,MRR,Recall10,label_set
+DeepSeek,0.422645564312231,0.6046652421652421,0.7722222222222223,Frozen T1D (9 pos incl. ramipril)
+Equal evidence fusion,0.045420909670675566,0.017678420580909855,0.0,Frozen T1D (9 pos incl. ramipril)
+PSCEF,0.7702214931742144,0.6982242675242879,0.7722222222222223,Frozen T1D (9 pos incl. ramipril)
+Qwen literal LR,0.028910883207122578,0.013481524110505188,0.0,Frozen T1D (9 pos incl. ramipril)
+RRF (same three experts),0.07813772673138163,0.03246680494552512,0.0,Frozen T1D (9 pos incl. ramipril)
+DeepSeek,0.4594871794871795,0.6883333333333334,0.8800000000000001,"Clean T1D (8 glycemic pos, excl. ramipril)"
+Equal evidence fusion,0.053887826806090014,0.02232627687370315,0.0,"Clean T1D (8 glycemic pos, excl. ramipril)"
+PSCEF,0.8821064459795621,0.8238842105263158,0.8800000000000001,"Clean T1D (8 glycemic pos, excl. ramipril)"
+Qwen literal LR,0.03165262943640128,0.015113804705133621,0.0,"Clean T1D (8 glycemic pos, excl. ramipril)"
+RRF (same three experts),0.08204975621769295,0.035919686814976974,0.0,"Clean T1D (8 glycemic pos, excl. ramipril)"

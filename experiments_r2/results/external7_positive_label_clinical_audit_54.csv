@@ -1,0 +1,55 @@
+disease,disease_name,drug_id,canonical_name,drkg_synonym,clinical_category,pharmacological_role
+Disease::MONDO:0006594,pemphigus,DrugBank::DB00073,Rituximab,rituximab-arrx,A_DiseaseModifying_or_PrimarySpecific,Anti-CD20 monoclonal antibody biologic
+Disease::MONDO:0020108,autoimmune hemolytic anemia,DrugBank::DB00087,Alemtuzumab,alemtuzumab,A_DiseaseModifying_or_PrimarySpecific,Anti-CD52 lymphocyte-depleting monoclonal antibody
+Disease::MONDO:0006594,pemphigus,DrugBank::DB00250,Dapsone,4-(4-amino-benzenesulfonyl)-phenylamine,A_DiseaseModifying_or_PrimarySpecific,Sulfone immunomodulator (first-line DH / steroid-sparing pemphigus)
+Disease::MONDO:0015614,dermatitis herpetiformis,DrugBank::DB00250,Dapsone,4-(4-amino-benzenesulfonyl)-phenylamine,A_DiseaseModifying_or_PrimarySpecific,Sulfone immunomodulator (first-line DH / steroid-sparing pemphigus)
+Disease::MONDO:0015614,dermatitis herpetiformis,DrugBank::DB00297,Bupivacaine,(±)-bupivacaine,C_Complication_or_Adjunct,Local anesthetic adjunct
+Disease::MONDO:0010138,thyrotoxicosis,DrugBank::DB00335,Atenolol,4-(2-hydroxy-3-((1-methylethyl)amino)propoxy)benzeneacetamide,B_AntiInflammatory_or_Symptomatic,Beta-1 blocker (symptomatic adrenergic blockade in thyrotoxicosis)
+Disease::MONDO:0043789,serum sickness,DrugBank::DB00368,Norepinephrine,"4-[(1r)-2-amino-1-hydroxyethyl]-1,2-benzenediol",C_Complication_or_Adjunct,Vasopressor (acute anaphylactic / serum-sickness shock rescue)
+Disease::MONDO:0006594,pemphigus,DrugBank::DB00443,Betamethasone,bétaméthasone,B_AntiInflammatory_or_Symptomatic,Systemic glucocorticoid
+Disease::MONDO:0015614,dermatitis herpetiformis,DrugBank::DB00443,Betamethasone,bétaméthasone,B_AntiInflammatory_or_Symptomatic,Systemic glucocorticoid
+Disease::MONDO:0009688,myasthenia gravis,DrugBank::DB00531,Cyclophosphamide,cyclophosphamide anhydrous,A_DiseaseModifying_or_PrimarySpecific,Alkylating immunosuppressant
+Disease::MONDO:0020108,autoimmune hemolytic anemia,DrugBank::DB00531,Cyclophosphamide,cyclophosphamide anhydrous,A_DiseaseModifying_or_PrimarySpecific,Alkylating immunosuppressant
+Disease::MONDO:0009688,myasthenia gravis,DrugBank::DB00545,Pyridostigmine,pyridostigmine,A_DiseaseModifying_or_PrimarySpecific,Acetylcholinesterase inhibitor (first-line MG neuromuscular therapy)
+Disease::MONDO:0005100,systemic sclerosis,DrugBank::DB00563,Methotrexate,methotrexatum,A_DiseaseModifying_or_PrimarySpecific,Antimetabolite immunosuppressant
+Disease::MONDO:0020108,autoimmune hemolytic anemia,DrugBank::DB00570,Vinblastine,vinblastine,A_DiseaseModifying_or_PrimarySpecific,Vinca alkaloid macrophage-targeted therapy in refractory AIHA
+Disease::MONDO:0010138,thyrotoxicosis,DrugBank::DB00571,Propranolol,propanolol,B_AntiInflammatory_or_Symptomatic,Non-selective beta-blocker (adrenergic blockade & T4->T3 inhibition)
+Disease::MONDO:0006594,pemphigus,DrugBank::DB00620,Triamcinolone,"9α-fluoro-11β,16α,17α,21-tetrahydroxypregna-1,4-diene-3,20-dione",B_AntiInflammatory_or_Symptomatic,Systemic glucocorticoid
+Disease::MONDO:0015614,dermatitis herpetiformis,DrugBank::DB00620,Triamcinolone,"9α-fluoro-11β,16α,17α,21-tetrahydroxypregna-1,4-diene-3,20-dione",B_AntiInflammatory_or_Symptomatic,Systemic glucocorticoid
+Disease::MONDO:0020108,autoimmune hemolytic anemia,DrugBank::DB00620,Triamcinolone,"9α-fluoro-11β,16α,17α,21-tetrahydroxypregna-1,4-diene-3,20-dione",B_AntiInflammatory_or_Symptomatic,Systemic glucocorticoid
+Disease::MONDO:0043789,serum sickness,DrugBank::DB00620,Triamcinolone,"9α-fluoro-11β,16α,17α,21-tetrahydroxypregna-1,4-diene-3,20-dione",B_AntiInflammatory_or_Symptomatic,Systemic glucocorticoid
+Disease::MONDO:0005100,systemic sclerosis,DrugBank::DB00635,Prednisone,dehydrocortisone,B_AntiInflammatory_or_Symptomatic,Systemic glucocorticoid
+Disease::MONDO:0006594,pemphigus,DrugBank::DB00635,Prednisone,dehydrocortisone,B_AntiInflammatory_or_Symptomatic,Systemic glucocorticoid
+Disease::MONDO:0010138,thyrotoxicosis,DrugBank::DB00635,Prednisone,dehydrocortisone,B_AntiInflammatory_or_Symptomatic,Systemic glucocorticoid
+Disease::MONDO:0015614,dermatitis herpetiformis,DrugBank::DB00635,Prednisone,dehydrocortisone,B_AntiInflammatory_or_Symptomatic,Systemic glucocorticoid
+Disease::MONDO:0043789,serum sickness,DrugBank::DB00635,Prednisone,dehydrocortisone,B_AntiInflammatory_or_Symptomatic,Systemic glucocorticoid
+Disease::MONDO:0005100,systemic sclerosis,DrugBank::DB00688,Mycophenolate mofetil,mycophenolate mofetil,A_DiseaseModifying_or_PrimarySpecific,IMPDH inhibitor immunosuppressant
+Disease::MONDO:0005100,systemic sclerosis,DrugBank::DB00722,Lisinopril,lisinoprilum,C_Complication_or_Adjunct,ACE inhibitor (scleroderma renal crisis organ complication)
+Disease::MONDO:0006594,pemphigus,DrugBank::DB00741,Hydrocortisone,17-hydroxycorticosterone,B_AntiInflammatory_or_Symptomatic,Systemic glucocorticoid
+Disease::MONDO:0015614,dermatitis herpetiformis,DrugBank::DB00741,Hydrocortisone,17-hydroxycorticosterone,B_AntiInflammatory_or_Symptomatic,Systemic glucocorticoid
+Disease::MONDO:0043789,serum sickness,DrugBank::DB00741,Hydrocortisone,17-hydroxycorticosterone,B_AntiInflammatory_or_Symptomatic,Systemic glucocorticoid
+Disease::MONDO:0005100,systemic sclerosis,DrugBank::DB00806,Pentoxifylline,pentoxifilina,C_Complication_or_Adjunct,Hemorheologic microvascular / Raynaud complication agent
+Disease::MONDO:0006594,pemphigus,DrugBank::DB00860,Prednisolone,delta(1)-dehydrocortisol,B_AntiInflammatory_or_Symptomatic,Systemic glucocorticoid
+Disease::MONDO:0015614,dermatitis herpetiformis,DrugBank::DB00860,Prednisolone,delta(1)-dehydrocortisol,B_AntiInflammatory_or_Symptomatic,Systemic glucocorticoid
+Disease::MONDO:0043789,serum sickness,DrugBank::DB00860,Prednisolone,delta(1)-dehydrocortisol,B_AntiInflammatory_or_Symptomatic,Systemic glucocorticoid
+Disease::MONDO:0006594,pemphigus,DrugBank::DB00959,Methylprednisolone,"6α-methyl-11β,17α,21-triol-1,4-pregnadiene-3,20-dione",B_AntiInflammatory_or_Symptomatic,Systemic glucocorticoid
+Disease::MONDO:0015614,dermatitis herpetiformis,DrugBank::DB00959,Methylprednisolone,"6α-methyl-11β,17α,21-triol-1,4-pregnadiene-3,20-dione",B_AntiInflammatory_or_Symptomatic,Systemic glucocorticoid
+Disease::MONDO:0043789,serum sickness,DrugBank::DB00959,Methylprednisolone,"6α-methyl-11β,17α,21-triol-1,4-pregnadiene-3,20-dione",B_AntiInflammatory_or_Symptomatic,Systemic glucocorticoid
+Disease::MONDO:0005100,systemic sclerosis,DrugBank::DB00993,Azathioprine,6-(1'-methyl-4'-nitro-5'-imidazolyl)-mercaptopurine,A_DiseaseModifying_or_PrimarySpecific,Purine antimetabolite immunosuppressant
+Disease::MONDO:0009688,myasthenia gravis,DrugBank::DB01010,Edrophonium,edrophonium ion,C_Complication_or_Adjunct,Short-acting anticholinesterase (MG diagnostic / cholinergic test)
+Disease::MONDO:0005100,systemic sclerosis,DrugBank::DB01024,Mycophenolic acid,(e)-6-(4-hydroxy-6-methoxy-7-methyl-3-oxo-5-phthalanyl)-4-methyl-4-hexenoic acid,A_DiseaseModifying_or_PrimarySpecific,Active IMPDH inhibitor immunosuppressant
+Disease::MONDO:0005100,systemic sclerosis,DrugBank::DB01097,Leflunomide,5-methylisoxazole-4-carboxylic acid (4-trifluoromethyl)anilide,A_DiseaseModifying_or_PrimarySpecific,Pyrimidine synthesis inhibitor DMARD
+Disease::MONDO:0005100,systemic sclerosis,DrugBank::DB01197,Captopril,captopryl,C_Complication_or_Adjunct,ACE inhibitor (scleroderma renal crisis organ complication)
+Disease::MONDO:0010138,thyrotoxicosis,DrugBank::DB01203,Nadolol,nadolol,B_AntiInflammatory_or_Symptomatic,Non-selective beta-blocker (symptomatic adrenergic blockade)
+Disease::MONDO:0006594,pemphigus,DrugBank::DB01234,Dexamethasone,16alpha-methyl-9alpha-fluoro-1-dehydrocortisol,B_AntiInflammatory_or_Symptomatic,Systemic glucocorticoid
+Disease::MONDO:0015614,dermatitis herpetiformis,DrugBank::DB01234,Dexamethasone,16alpha-methyl-9alpha-fluoro-1-dehydrocortisol,B_AntiInflammatory_or_Symptomatic,Systemic glucocorticoid
+Disease::MONDO:0043789,serum sickness,DrugBank::DB01234,Dexamethasone,16alpha-methyl-9alpha-fluoro-1-dehydrocortisol,B_AntiInflammatory_or_Symptomatic,Systemic glucocorticoid
+Disease::MONDO:0009688,myasthenia gravis,DrugBank::DB01257,Eculizumab,eculizumab,A_DiseaseModifying_or_PrimarySpecific,Anti-C5 complement monoclonal antibody biologic (FDA-approved MG)
+Disease::MONDO:0006594,pemphigus,DrugBank::DB01284,Cosyntropin (Tetracosactide),tetracosactide,B_AntiInflammatory_or_Symptomatic,ACTH analog
+Disease::MONDO:0043789,serum sickness,DrugBank::DB01285,Corticotropin,corticotrophin,B_AntiInflammatory_or_Symptomatic,Adrenocorticotropic hormone
+Disease::MONDO:0009688,myasthenia gravis,DrugBank::DB01364,Ephedrine,l(−)-ephedrine,B_AntiInflammatory_or_Symptomatic,Sympathomimetic neuromuscular transmission adjunct in MG
+Disease::MONDO:0006594,pemphigus,DrugBank::DB01380,Cortisone acetate,cortisone 21-acetate,B_AntiInflammatory_or_Symptomatic,Systemic glucocorticoid
+Disease::MONDO:0015614,dermatitis herpetiformis,DrugBank::DB01380,Cortisone acetate,cortisone 21-acetate,B_AntiInflammatory_or_Symptomatic,Systemic glucocorticoid
+Disease::MONDO:0043789,serum sickness,DrugBank::DB01380,Cortisone acetate,cortisone 21-acetate,B_AntiInflammatory_or_Symptomatic,Systemic glucocorticoid
+Disease::MONDO:0009688,myasthenia gravis,DrugBank::DB01400,Neostigmine,eustigmin,A_DiseaseModifying_or_PrimarySpecific,Acetylcholinesterase inhibitor (MG neuromuscular therapy)
+Disease::MONDO:0020108,autoimmune hemolytic anemia,DrugBank::DB01406,Danazol,danazol,A_DiseaseModifying_or_PrimarySpecific,Attenuated androgen steroid-sparing therapy in AIHA

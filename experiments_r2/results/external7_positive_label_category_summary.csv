@@ -1,0 +1,8 @@
+disease,disease_name,A_DiseaseModifying_or_PrimarySpecific,B_AntiInflammatory_or_Symptomatic,C_Complication_or_Adjunct,Total
+Disease::MONDO:0005100,systemic sclerosis,5,1,3,9
+Disease::MONDO:0006594,pemphigus,2,9,0,11
+Disease::MONDO:0009688,myasthenia gravis,4,1,1,6
+Disease::MONDO:0010138,thyrotoxicosis,0,4,0,4
+Disease::MONDO:0015614,dermatitis herpetiformis,1,8,1,10
+Disease::MONDO:0020108,autoimmune hemolytic anemia,4,1,0,5
+Disease::MONDO:0043789,serum sickness,0,8,1,9

@@ -1,0 +1,145 @@
+disease,disease_name,drug_id,canonical_name,drkg_synonym,source_db,clinical_category,broad_family,pharmacological_role
+Disease::MONDO:0005147,type 1 diabetes mellitus,DrugBank::DB00030,Regular human insulin,insulin human,DRUGBANK,A_DiseaseModifying_or_PrimarySpecific,Insulin/Glycemic,Insulin / glycemic replacement
+Disease::MONDO:0005147,type 1 diabetes mellitus,DrugBank::DB00046,Insulin lispro,insulin lispro-aabc,DRUGBANK,A_DiseaseModifying_or_PrimarySpecific,Insulin/Glycemic,Insulin / glycemic replacement
+Disease::MONDO:0005147,type 1 diabetes mellitus,DrugBank::DB00047,Insulin glargine,insulin glargine (rdna origin),DRUGBANK,A_DiseaseModifying_or_PrimarySpecific,Insulin/Glycemic,Insulin / glycemic replacement
+Disease::MONDO:0005147,type 1 diabetes mellitus,DrugBank::DB00071,Insulin pork,insulin porcine,DRUGBANK,A_DiseaseModifying_or_PrimarySpecific,Insulin/Glycemic,Insulin / glycemic replacement
+Disease::MONDO:0005147,type 1 diabetes mellitus,DrugBank::DB00178,Ramipril,ramiprilum,Hetionet,C_Complication_or_Adjunct,Complication/Adjunct,ACE inhibitor (diabetic nephropathy / vascular complication)
+Disease::MONDO:0005147,type 1 diabetes mellitus,DrugBank::DB01278,Pramlintide,pramlintide,DRUGBANK,A_DiseaseModifying_or_PrimarySpecific,Insulin/Glycemic,Amylin analog / adjunct glycemic therapy
+Disease::MONDO:0005147,type 1 diabetes mellitus,DrugBank::DB01307,Insulin detemir,insulin detemir recombinant,DRUGBANK,A_DiseaseModifying_or_PrimarySpecific,Insulin/Glycemic,Insulin detemir / glycemic replacement
+Disease::MONDO:0005147,type 1 diabetes mellitus,DrugBank::DB01309,Insulin glulisine,insulina glulisina,DRUGBANK,A_DiseaseModifying_or_PrimarySpecific,Insulin/Glycemic,Insulin / glycemic replacement
+Disease::MONDO:0005147,type 1 diabetes mellitus,DrugBank::DB09564,Insulin degludec,insulina degludec,DRUGBANK,A_DiseaseModifying_or_PrimarySpecific,Insulin/Glycemic,Insulin / glycemic replacement
+Disease::MONDO:0005301,multiple sclerosis,DrugBank::DB00242,Cladribine,2-chloro-6-amino-9-(2-deoxy-β-d-erythro-pentofuranosyl)purine,Hetionet,A_DiseaseModifying_or_PrimarySpecific,DMARD/Biologic/DMT,Purine nucleoside lymphocyte-depleting DMT
+Disease::MONDO:0005301,multiple sclerosis,DrugBank::DB00443,Betamethasone,bétaméthasone,Hetionet,B_AntiInflammatory_or_Symptomatic,Glucocorticoid/ACTH,Systemic glucocorticoid
+Disease::MONDO:0005301,multiple sclerosis,DrugBank::DB00563,Methotrexate,methotrexatum,DRUGBANK+Hetionet,A_DiseaseModifying_or_PrimarySpecific,DMARD/Biologic/DMT,Antimetabolite conventional DMARD
+Disease::MONDO:0005301,multiple sclerosis,DrugBank::DB00620,Triamcinolone,"9α-fluoro-11β,16α,17α,21-tetrahydroxypregna-1,4-diene-3,20-dione",Hetionet,B_AntiInflammatory_or_Symptomatic,Glucocorticoid/ACTH,Systemic glucocorticoid
+Disease::MONDO:0005301,multiple sclerosis,DrugBank::DB00635,Prednisone,dehydrocortisone,Hetionet,B_AntiInflammatory_or_Symptomatic,Glucocorticoid/ACTH,Systemic glucocorticoid
+Disease::MONDO:0005301,multiple sclerosis,DrugBank::DB00860,Prednisolone,delta(1)-dehydrocortisol,Hetionet,B_AntiInflammatory_or_Symptomatic,Glucocorticoid/ACTH,Systemic glucocorticoid
+Disease::MONDO:0005301,multiple sclerosis,DrugBank::DB00959,Methylprednisolone,"6α-methyl-11β,17α,21-triol-1,4-pregnadiene-3,20-dione",Hetionet,B_AntiInflammatory_or_Symptomatic,Glucocorticoid/ACTH,Systemic glucocorticoid
+Disease::MONDO:0005301,multiple sclerosis,DrugBank::DB00993,Azathioprine,6-(1'-methyl-4'-nitro-5'-imidazolyl)-mercaptopurine,DRUGBANK+Hetionet,A_DiseaseModifying_or_PrimarySpecific,DMARD/Biologic/DMT,Purine antimetabolite immunosuppressant
+Disease::MONDO:0005301,multiple sclerosis,DrugBank::DB01204,Mitoxantrone,mitoxantronum,Hetionet,A_DiseaseModifying_or_PrimarySpecific,DMARD/Biologic/DMT,Topoisomerase II immunosuppressant DMT
+Disease::MONDO:0005301,multiple sclerosis,DrugBank::DB01234,Dexamethasone,16alpha-methyl-9alpha-fluoro-1-dehydrocortisol,Hetionet,B_AntiInflammatory_or_Symptomatic,Glucocorticoid/ACTH,Systemic glucocorticoid
+Disease::MONDO:0005301,multiple sclerosis,DrugBank::DB05259,Glatiramer acetate,cop 1,DRUGBANK,A_DiseaseModifying_or_PrimarySpecific,DMARD/Biologic/DMT,Immunomodulatory polypeptide MS DMT
+Disease::MONDO:0005301,multiple sclerosis,DrugBank::DB06637,Dalfampridine,dalfampridine,DRUGBANK,B_AntiInflammatory_or_Symptomatic,Symptomatic neuro,Potassium channel blocker (MS walking-speed symptomatic)
+Disease::MONDO:0005301,multiple sclerosis,DrugBank::DB08868,Fingolimod,fingolimodum,Hetionet,A_DiseaseModifying_or_PrimarySpecific,DMARD/Biologic/DMT,S1P receptor modulator MS DMT
+Disease::MONDO:0005301,multiple sclerosis,DrugBank::DB08880,Teriflunomide,teriflunomida,DRUGBANK,A_DiseaseModifying_or_PrimarySpecific,DMARD/Biologic/DMT,DHODH inhibitor MS DMT
+Disease::MONDO:0005301,multiple sclerosis,DrugBank::DB08908,Dimethyl fumarate,dimethyl trans-ethylenedicarboxylate,DRUGBANK,A_DiseaseModifying_or_PrimarySpecific,DMARD/Biologic/DMT,Nrf2-activating immunomodulator MS DMT
+Disease::MONDO:0005301,multiple sclerosis,DrugBank::DB09061,Cannabidiol / Nabiximols,"(1'r,2'r)-5'-methyl-4-pentyl-2'-(prop-1-en-2-yl)-1',2',3',4'-tetrahydrobiphenyl-2,6-diol",DRUGBANK,B_AntiInflammatory_or_Symptomatic,Symptomatic neuro,Cannabinoid (MS spasticity symptomatic)
+Disease::MONDO:0005301,multiple sclerosis,DrugBank::DB09122,Peginterferon beta-1a,peginterferon beta-1a,DRUGBANK,A_DiseaseModifying_or_PrimarySpecific,DMARD/Biologic/DMT,Interferon beta MS DMT
+Disease::MONDO:0005306,ankylosing spondylitis,DrugBank::DB00005,Etanercept,recombinant human tnf,DRUGBANK,A_DiseaseModifying_or_PrimarySpecific,DMARD/Biologic/DMT,TNF-alpha inhibitor biologic
+Disease::MONDO:0005306,ankylosing spondylitis,DrugBank::DB00065,Infliximab,"immunoglobulin g (human-mouse monoclonal ca2 heavy chain anti-human tumor necrosis factor), disulfide with human-mouse monoclonal ca2 light chain, dimer",DRUGBANK,A_DiseaseModifying_or_PrimarySpecific,DMARD/Biologic/DMT,TNF-alpha inhibitor biologic
+Disease::MONDO:0005306,ankylosing spondylitis,DrugBank::DB00297,Bupivacaine,(±)-bupivacaine,DRUGBANK,C_Complication_or_Adjunct,Complication/Adjunct,Local anesthetic (intra-articular / procedural analgesia)
+Disease::MONDO:0005306,ankylosing spondylitis,DrugBank::DB00328,Indomethacin,indomethacin,DRUGBANK,B_AntiInflammatory_or_Symptomatic,NSAID/Salicylate,NSAID
+Disease::MONDO:0005306,ankylosing spondylitis,DrugBank::DB00443,Betamethasone,bétaméthasone,DRUGBANK+Hetionet,B_AntiInflammatory_or_Symptomatic,Glucocorticoid/ACTH,Systemic glucocorticoid
+Disease::MONDO:0005306,ankylosing spondylitis,DrugBank::DB00482,Celecoxib,p-(5-p-tolyl-3-(trifluoromethyl)pyrazol-1-yl)benzenesulfonamide,DRUGBANK,B_AntiInflammatory_or_Symptomatic,NSAID/Salicylate,COX-2 selective NSAID
+Disease::MONDO:0005306,ankylosing spondylitis,DrugBank::DB00500,Tolmetin,1-methyl-5-(4-methylbenzoyl)-pyrrole-2-acetic acid,DRUGBANK,B_AntiInflammatory_or_Symptomatic,NSAID/Salicylate,NSAID
+Disease::MONDO:0005306,ankylosing spondylitis,DrugBank::DB00554,Piroxicam,pyroxycam,DRUGBANK,B_AntiInflammatory_or_Symptomatic,NSAID/Salicylate,NSAID
+Disease::MONDO:0005306,ankylosing spondylitis,DrugBank::DB00563,Methotrexate,methotrexatum,Hetionet,A_DiseaseModifying_or_PrimarySpecific,DMARD/Biologic/DMT,Antimetabolite conventional DMARD
+Disease::MONDO:0005306,ankylosing spondylitis,DrugBank::DB00586,Diclofenac,diclofenacum,DRUGBANK,B_AntiInflammatory_or_Symptomatic,NSAID/Salicylate,NSAID
+Disease::MONDO:0005306,ankylosing spondylitis,DrugBank::DB00605,Sulindac,cis-5-fluoro-2-methyl-1-((p-methylsulfinyl)benzylidene)indene-3-acetic acid,DRUGBANK,B_AntiInflammatory_or_Symptomatic,NSAID/Salicylate,NSAID
+Disease::MONDO:0005306,ankylosing spondylitis,DrugBank::DB00620,Triamcinolone,"9α-fluoro-11β,16α,17α,21-tetrahydroxypregna-1,4-diene-3,20-dione",DRUGBANK+Hetionet,B_AntiInflammatory_or_Symptomatic,Glucocorticoid/ACTH,Systemic glucocorticoid
+Disease::MONDO:0005306,ankylosing spondylitis,DrugBank::DB00635,Prednisone,dehydrocortisone,DRUGBANK+Hetionet,B_AntiInflammatory_or_Symptomatic,Glucocorticoid/ACTH,Systemic glucocorticoid
+Disease::MONDO:0005306,ankylosing spondylitis,DrugBank::DB00712,Flurbiprofen,3-fluoro-4-phenylhydratropic acid,DRUGBANK,B_AntiInflammatory_or_Symptomatic,NSAID/Salicylate,NSAID
+Disease::MONDO:0005306,ankylosing spondylitis,DrugBank::DB00741,Hydrocortisone,17-hydroxycorticosterone,DRUGBANK,B_AntiInflammatory_or_Symptomatic,Glucocorticoid/ACTH,Systemic glucocorticoid
+Disease::MONDO:0005306,ankylosing spondylitis,DrugBank::DB00788,Naproxen,(+)-2-(6-methoxy-2-naphthyl)propionic acid,DRUGBANK,B_AntiInflammatory_or_Symptomatic,NSAID/Salicylate,NSAID
+Disease::MONDO:0005306,ankylosing spondylitis,DrugBank::DB00795,Sulfasalazine,azopyrin,Hetionet,A_DiseaseModifying_or_PrimarySpecific,DMARD/Biologic/DMT,Aminosalicylate conventional DMARD
+Disease::MONDO:0005306,ankylosing spondylitis,DrugBank::DB00860,Prednisolone,delta(1)-dehydrocortisol,DRUGBANK+Hetionet,B_AntiInflammatory_or_Symptomatic,Glucocorticoid/ACTH,Systemic glucocorticoid
+Disease::MONDO:0005306,ankylosing spondylitis,DrugBank::DB00863,Ranitidine,ranitidina,DRUGBANK,C_Complication_or_Adjunct,Complication/Adjunct,H2-receptor antagonist (NSAID GI ulcer prophylaxis)
+Disease::MONDO:0005306,ankylosing spondylitis,DrugBank::DB00939,Mefenamic acid,"n-(2,6-dichloro-3-methylphenyl)anthranilic acid",DRUGBANK,B_AntiInflammatory_or_Symptomatic,NSAID/Salicylate,NSAID
+Disease::MONDO:0005306,ankylosing spondylitis,DrugBank::DB00959,Methylprednisolone,"6α-methyl-11β,17α,21-triol-1,4-pregnadiene-3,20-dione",DRUGBANK+Hetionet,B_AntiInflammatory_or_Symptomatic,Glucocorticoid/ACTH,Systemic glucocorticoid
+Disease::MONDO:0005306,ankylosing spondylitis,DrugBank::DB01009,Ketoprofen,3-benzoylhydratropic acid,DRUGBANK,B_AntiInflammatory_or_Symptomatic,NSAID/Salicylate,NSAID
+Disease::MONDO:0005306,ankylosing spondylitis,DrugBank::DB01050,Ibuprofen,(4-isobutylphenyl)-α-methylacetic acid,DRUGBANK,B_AntiInflammatory_or_Symptomatic,NSAID/Salicylate,NSAID
+Disease::MONDO:0005306,ankylosing spondylitis,DrugBank::DB01234,Dexamethasone,16alpha-methyl-9alpha-fluoro-1-dehydrocortisol,DRUGBANK+Hetionet,B_AntiInflammatory_or_Symptomatic,Glucocorticoid/ACTH,Systemic glucocorticoid
+Disease::MONDO:0005306,ankylosing spondylitis,DrugBank::DB01284,Cosyntropin (Tetracosactide),tetracosactide,DRUGBANK,B_AntiInflammatory_or_Symptomatic,Glucocorticoid/ACTH,ACTH analog
+Disease::MONDO:0005306,ankylosing spondylitis,DrugBank::DB01285,Corticotropin,corticotrophin,DRUGBANK,B_AntiInflammatory_or_Symptomatic,Glucocorticoid/ACTH,Adrenocorticotropic hormone
+Disease::MONDO:0005306,ankylosing spondylitis,DrugBank::DB01380,Cortisone acetate,cortisone 21-acetate,DRUGBANK,B_AntiInflammatory_or_Symptomatic,Glucocorticoid/ACTH,Systemic glucocorticoid
+Disease::MONDO:0005306,ankylosing spondylitis,DrugBank::DB09029,Secukinumab,secukinumab,DRUGBANK,A_DiseaseModifying_or_PrimarySpecific,DMARD/Biologic/DMT,IL-17A inhibitor biologic
+Disease::MONDO:0007915,systemic lupus erythematosus,DrugBank::DB00091,Cyclosporine,ciclosporine,Hetionet,A_DiseaseModifying_or_PrimarySpecific,DMARD/Biologic/DMT,Calcineurin inhibitor immunosuppressant
+Disease::MONDO:0007915,systemic lupus erythematosus,DrugBank::DB00250,Dapsone,4-(4-amino-benzenesulfonyl)-phenylamine,Hetionet,A_DiseaseModifying_or_PrimarySpecific,DMARD/Biologic/DMT,Sulfone neutrophil/immunomodulator
+Disease::MONDO:0007915,systemic lupus erythematosus,DrugBank::DB00297,Bupivacaine,(±)-bupivacaine,DRUGBANK,C_Complication_or_Adjunct,Complication/Adjunct,Local anesthetic (intra-articular / procedural analgesia)
+Disease::MONDO:0007915,systemic lupus erythematosus,DrugBank::DB00443,Betamethasone,bétaméthasone,DRUGBANK+Hetionet,B_AntiInflammatory_or_Symptomatic,Glucocorticoid/ACTH,Systemic glucocorticoid
+Disease::MONDO:0007915,systemic lupus erythematosus,DrugBank::DB00563,Methotrexate,methotrexatum,DRUGBANK+Hetionet,A_DiseaseModifying_or_PrimarySpecific,DMARD/Biologic/DMT,Antimetabolite conventional DMARD
+Disease::MONDO:0007915,systemic lupus erythematosus,DrugBank::DB00620,Triamcinolone,"9α-fluoro-11β,16α,17α,21-tetrahydroxypregna-1,4-diene-3,20-dione",DRUGBANK+Hetionet,B_AntiInflammatory_or_Symptomatic,Glucocorticoid/ACTH,Systemic glucocorticoid
+Disease::MONDO:0007915,systemic lupus erythematosus,DrugBank::DB00635,Prednisone,dehydrocortisone,DRUGBANK+Hetionet,B_AntiInflammatory_or_Symptomatic,Glucocorticoid/ACTH,Systemic glucocorticoid
+Disease::MONDO:0007915,systemic lupus erythematosus,DrugBank::DB00688,Mycophenolate mofetil,mycophenolate mofetil,Hetionet,A_DiseaseModifying_or_PrimarySpecific,DMARD/Biologic/DMT,IMPDH inhibitor immunosuppressant
+Disease::MONDO:0007915,systemic lupus erythematosus,DrugBank::DB00741,Hydrocortisone,17-hydroxycorticosterone,DRUGBANK+Hetionet,B_AntiInflammatory_or_Symptomatic,Glucocorticoid/ACTH,Systemic glucocorticoid
+Disease::MONDO:0007915,systemic lupus erythematosus,DrugBank::DB00860,Prednisolone,delta(1)-dehydrocortisol,DRUGBANK+Hetionet,B_AntiInflammatory_or_Symptomatic,Glucocorticoid/ACTH,Systemic glucocorticoid
+Disease::MONDO:0007915,systemic lupus erythematosus,DrugBank::DB00945,Aspirin,2-acetoxybenzenecarboxylic acid,DRUGBANK,B_AntiInflammatory_or_Symptomatic,NSAID/Salicylate,Salicylate NSAID / antiplatelet
+Disease::MONDO:0007915,systemic lupus erythematosus,DrugBank::DB00959,Methylprednisolone,"6α-methyl-11β,17α,21-triol-1,4-pregnadiene-3,20-dione",DRUGBANK+Hetionet,B_AntiInflammatory_or_Symptomatic,Glucocorticoid/ACTH,Systemic glucocorticoid
+Disease::MONDO:0007915,systemic lupus erythematosus,DrugBank::DB00993,Azathioprine,6-(1'-methyl-4'-nitro-5'-imidazolyl)-mercaptopurine,Hetionet,A_DiseaseModifying_or_PrimarySpecific,DMARD/Biologic/DMT,Purine antimetabolite immunosuppressant
+Disease::MONDO:0007915,systemic lupus erythematosus,DrugBank::DB01097,Leflunomide,5-methylisoxazole-4-carboxylic acid (4-trifluoromethyl)anilide,Hetionet,A_DiseaseModifying_or_PrimarySpecific,DMARD/Biologic/DMT,Pyrimidine synthesis inhibitor DMARD
+Disease::MONDO:0007915,systemic lupus erythematosus,DrugBank::DB01234,Dexamethasone,16alpha-methyl-9alpha-fluoro-1-dehydrocortisol,DRUGBANK+Hetionet,B_AntiInflammatory_or_Symptomatic,Glucocorticoid/ACTH,Systemic glucocorticoid
+Disease::MONDO:0007915,systemic lupus erythematosus,DrugBank::DB01284,Cosyntropin (Tetracosactide),tetracosactide,DRUGBANK,B_AntiInflammatory_or_Symptomatic,Glucocorticoid/ACTH,ACTH analog
+Disease::MONDO:0007915,systemic lupus erythematosus,DrugBank::DB01285,Corticotropin,corticotrophin,DRUGBANK,B_AntiInflammatory_or_Symptomatic,Glucocorticoid/ACTH,Adrenocorticotropic hormone
+Disease::MONDO:0007915,systemic lupus erythematosus,DrugBank::DB01380,Cortisone acetate,cortisone 21-acetate,DRUGBANK,B_AntiInflammatory_or_Symptomatic,Glucocorticoid/ACTH,Systemic glucocorticoid
+Disease::MONDO:0007915,systemic lupus erythematosus,DrugBank::DB01611,Hydroxychloroquine,2-(n-(4-(7-chlor-4-chinolylamino)-4-methylbutyl)ethylamino)ethanol,DRUGBANK,A_DiseaseModifying_or_PrimarySpecific,DMARD/Biologic/DMT,Antimalarial immunomodulator DMARD
+Disease::MONDO:0008383,rheumatoid arthritis,DrugBank::DB00005,Etanercept,recombinant human tnf,DRUGBANK,A_DiseaseModifying_or_PrimarySpecific,DMARD/Biologic/DMT,TNF-alpha inhibitor biologic
+Disease::MONDO:0008383,rheumatoid arthritis,DrugBank::DB00065,Infliximab,"immunoglobulin g (human-mouse monoclonal ca2 heavy chain anti-human tumor necrosis factor), disulfide with human-mouse monoclonal ca2 light chain, dimer",DRUGBANK,A_DiseaseModifying_or_PrimarySpecific,DMARD/Biologic/DMT,TNF-alpha inhibitor biologic
+Disease::MONDO:0008383,rheumatoid arthritis,DrugBank::DB00091,Cyclosporine,ciclosporine,Hetionet,A_DiseaseModifying_or_PrimarySpecific,DMARD/Biologic/DMT,Calcineurin inhibitor immunosuppressant
+Disease::MONDO:0008383,rheumatoid arthritis,DrugBank::DB00153,Ergocalciferol (Vitamin D2),ergocalciferol,Hetionet,C_Complication_or_Adjunct,Complication/Adjunct,Vitamin supplement (osteoporosis / steroid prophylaxis)
+Disease::MONDO:0008383,rheumatoid arthritis,DrugBank::DB00297,Bupivacaine,(±)-bupivacaine,DRUGBANK,C_Complication_or_Adjunct,Complication/Adjunct,Local anesthetic (intra-articular / procedural analgesia)
+Disease::MONDO:0008383,rheumatoid arthritis,DrugBank::DB00328,Indomethacin,indomethacin,DRUGBANK,B_AntiInflammatory_or_Symptomatic,NSAID/Salicylate,NSAID
+Disease::MONDO:0008383,rheumatoid arthritis,DrugBank::DB00443,Betamethasone,bétaméthasone,DRUGBANK+Hetionet,B_AntiInflammatory_or_Symptomatic,Glucocorticoid/ACTH,Systemic glucocorticoid
+Disease::MONDO:0008383,rheumatoid arthritis,DrugBank::DB00461,Nabumetone,nabumetone,DRUGBANK,B_AntiInflammatory_or_Symptomatic,NSAID/Salicylate,NSAID
+Disease::MONDO:0008383,rheumatoid arthritis,DrugBank::DB00469,Tenoxicam,ténoxicam,DRUGBANK,B_AntiInflammatory_or_Symptomatic,NSAID/Salicylate,NSAID
+Disease::MONDO:0008383,rheumatoid arthritis,DrugBank::DB00482,Celecoxib,p-(5-p-tolyl-3-(trifluoromethyl)pyrazol-1-yl)benzenesulfonamide,DRUGBANK,B_AntiInflammatory_or_Symptomatic,NSAID/Salicylate,COX-2 selective NSAID
+Disease::MONDO:0008383,rheumatoid arthritis,DrugBank::DB00500,Tolmetin,1-methyl-5-(4-methylbenzoyl)-pyrrole-2-acetic acid,DRUGBANK,B_AntiInflammatory_or_Symptomatic,NSAID/Salicylate,NSAID
+Disease::MONDO:0008383,rheumatoid arthritis,DrugBank::DB00554,Piroxicam,pyroxycam,DRUGBANK,B_AntiInflammatory_or_Symptomatic,NSAID/Salicylate,NSAID
+Disease::MONDO:0008383,rheumatoid arthritis,DrugBank::DB00563,Methotrexate,methotrexatum,Hetionet,A_DiseaseModifying_or_PrimarySpecific,DMARD/Biologic/DMT,Antimetabolite conventional DMARD
+Disease::MONDO:0008383,rheumatoid arthritis,DrugBank::DB00573,Fenoprofen,fenoprofen,DRUGBANK,B_AntiInflammatory_or_Symptomatic,NSAID/Salicylate,NSAID
+Disease::MONDO:0008383,rheumatoid arthritis,DrugBank::DB00580,Valdecoxib,valdecoxib,DRUGBANK,B_AntiInflammatory_or_Symptomatic,NSAID/Salicylate,COX-2 selective NSAID (withdrawn)
+Disease::MONDO:0008383,rheumatoid arthritis,DrugBank::DB00586,Diclofenac,diclofenacum,DRUGBANK,B_AntiInflammatory_or_Symptomatic,NSAID/Salicylate,NSAID
+Disease::MONDO:0008383,rheumatoid arthritis,DrugBank::DB00605,Sulindac,cis-5-fluoro-2-methyl-1-((p-methylsulfinyl)benzylidene)indene-3-acetic acid,DRUGBANK,B_AntiInflammatory_or_Symptomatic,NSAID/Salicylate,NSAID
+Disease::MONDO:0008383,rheumatoid arthritis,DrugBank::DB00608,Chloroquine,chloroquine,DRUGBANK,A_DiseaseModifying_or_PrimarySpecific,DMARD/Biologic/DMT,Antimalarial immunomodulator DMARD
+Disease::MONDO:0008383,rheumatoid arthritis,DrugBank::DB00620,Triamcinolone,"9α-fluoro-11β,16α,17α,21-tetrahydroxypregna-1,4-diene-3,20-dione",DRUGBANK+Hetionet,B_AntiInflammatory_or_Symptomatic,Glucocorticoid/ACTH,Systemic glucocorticoid
+Disease::MONDO:0008383,rheumatoid arthritis,DrugBank::DB00635,Prednisone,dehydrocortisone,DRUGBANK+Hetionet,B_AntiInflammatory_or_Symptomatic,Glucocorticoid/ACTH,Systemic glucocorticoid
+Disease::MONDO:0008383,rheumatoid arthritis,DrugBank::DB00712,Flurbiprofen,3-fluoro-4-phenylhydratropic acid,DRUGBANK,B_AntiInflammatory_or_Symptomatic,NSAID/Salicylate,NSAID
+Disease::MONDO:0008383,rheumatoid arthritis,DrugBank::DB00741,Hydrocortisone,17-hydroxycorticosterone,DRUGBANK+Hetionet,B_AntiInflammatory_or_Symptomatic,Glucocorticoid/ACTH,Systemic glucocorticoid
+Disease::MONDO:0008383,rheumatoid arthritis,DrugBank::DB00749,Etodolac,"1,3,4,9-tetrahydro-1,8-diethylpyrano(3,4-b)indole-1-acetic acid",DRUGBANK,B_AntiInflammatory_or_Symptomatic,NSAID/Salicylate,NSAID
+Disease::MONDO:0008383,rheumatoid arthritis,DrugBank::DB00788,Naproxen,(+)-2-(6-methoxy-2-naphthyl)propionic acid,DRUGBANK,B_AntiInflammatory_or_Symptomatic,NSAID/Salicylate,NSAID
+Disease::MONDO:0008383,rheumatoid arthritis,DrugBank::DB00795,Sulfasalazine,azopyrin,DRUGBANK+Hetionet,A_DiseaseModifying_or_PrimarySpecific,DMARD/Biologic/DMT,Aminosalicylate conventional DMARD
+Disease::MONDO:0008383,rheumatoid arthritis,DrugBank::DB00814,Meloxicam,meloxicam,DRUGBANK,B_AntiInflammatory_or_Symptomatic,NSAID/Salicylate,NSAID
+Disease::MONDO:0008383,rheumatoid arthritis,DrugBank::DB00859,Penicillamine,"(s)-3,3-dimethylcysteine",Hetionet,A_DiseaseModifying_or_PrimarySpecific,DMARD/Biologic/DMT,Chelating / historical DMARD
+Disease::MONDO:0008383,rheumatoid arthritis,DrugBank::DB00860,Prednisolone,delta(1)-dehydrocortisol,DRUGBANK+Hetionet,B_AntiInflammatory_or_Symptomatic,Glucocorticoid/ACTH,Systemic glucocorticoid
+Disease::MONDO:0008383,rheumatoid arthritis,DrugBank::DB00861,Diflunisal,"5-(2,4-difluorophenyl)salicylic acid",DRUGBANK,B_AntiInflammatory_or_Symptomatic,NSAID/Salicylate,Salicylate NSAID
+Disease::MONDO:0008383,rheumatoid arthritis,DrugBank::DB00863,Ranitidine,ranitidina,DRUGBANK,C_Complication_or_Adjunct,Complication/Adjunct,H2-receptor antagonist (NSAID GI ulcer prophylaxis)
+Disease::MONDO:0008383,rheumatoid arthritis,DrugBank::DB00864,Tacrolimus,"tacrolimus, anhydrous",DRUGBANK,A_DiseaseModifying_or_PrimarySpecific,DMARD/Biologic/DMT,Calcineurin inhibitor immunosuppressant
+Disease::MONDO:0008383,rheumatoid arthritis,DrugBank::DB00939,Mefenamic acid,"n-(2,6-dichloro-3-methylphenyl)anthranilic acid",DRUGBANK,B_AntiInflammatory_or_Symptomatic,NSAID/Salicylate,NSAID
+Disease::MONDO:0008383,rheumatoid arthritis,DrugBank::DB00945,Aspirin,2-acetoxybenzenecarboxylic acid,DRUGBANK,B_AntiInflammatory_or_Symptomatic,NSAID/Salicylate,Salicylate NSAID / antiplatelet
+Disease::MONDO:0008383,rheumatoid arthritis,DrugBank::DB00959,Methylprednisolone,"6α-methyl-11β,17α,21-triol-1,4-pregnadiene-3,20-dione",DRUGBANK+Hetionet,B_AntiInflammatory_or_Symptomatic,Glucocorticoid/ACTH,Systemic glucocorticoid
+Disease::MONDO:0008383,rheumatoid arthritis,DrugBank::DB00991,Oxaprozin,oxaprozina,DRUGBANK,B_AntiInflammatory_or_Symptomatic,NSAID/Salicylate,NSAID
+Disease::MONDO:0008383,rheumatoid arthritis,DrugBank::DB00993,Azathioprine,6-(1'-methyl-4'-nitro-5'-imidazolyl)-mercaptopurine,DRUGBANK+Hetionet,A_DiseaseModifying_or_PrimarySpecific,DMARD/Biologic/DMT,Purine antimetabolite immunosuppressant
+Disease::MONDO:0008383,rheumatoid arthritis,DrugBank::DB00995,Auranofin,"2,3,4,6-tetra-o-acetyl-1-thio-beta-d-glucopyranosato-s (triethylphosphine)gold",DRUGBANK+Hetionet,A_DiseaseModifying_or_PrimarySpecific,DMARD/Biologic/DMT,Oral gold salt DMARD
+Disease::MONDO:0008383,rheumatoid arthritis,DrugBank::DB01009,Ketoprofen,3-benzoylhydratropic acid,DRUGBANK,B_AntiInflammatory_or_Symptomatic,NSAID/Salicylate,NSAID
+Disease::MONDO:0008383,rheumatoid arthritis,DrugBank::DB01050,Ibuprofen,(4-isobutylphenyl)-α-methylacetic acid,DRUGBANK,B_AntiInflammatory_or_Symptomatic,NSAID/Salicylate,NSAID
+Disease::MONDO:0008383,rheumatoid arthritis,DrugBank::DB01097,Leflunomide,5-methylisoxazole-4-carboxylic acid (4-trifluoromethyl)anilide,DRUGBANK+Hetionet,A_DiseaseModifying_or_PrimarySpecific,DMARD/Biologic/DMT,Pyrimidine synthesis inhibitor DMARD
+Disease::MONDO:0008383,rheumatoid arthritis,DrugBank::DB01234,Dexamethasone,16alpha-methyl-9alpha-fluoro-1-dehydrocortisol,DRUGBANK+Hetionet,B_AntiInflammatory_or_Symptomatic,Glucocorticoid/ACTH,Systemic glucocorticoid
+Disease::MONDO:0008383,rheumatoid arthritis,DrugBank::DB01284,Cosyntropin (Tetracosactide),tetracosactide,DRUGBANK,B_AntiInflammatory_or_Symptomatic,Glucocorticoid/ACTH,ACTH analog
+Disease::MONDO:0008383,rheumatoid arthritis,DrugBank::DB01285,Corticotropin,corticotrophin,DRUGBANK,B_AntiInflammatory_or_Symptomatic,Glucocorticoid/ACTH,Adrenocorticotropic hormone
+Disease::MONDO:0008383,rheumatoid arthritis,DrugBank::DB01380,Cortisone acetate,cortisone 21-acetate,DRUGBANK,B_AntiInflammatory_or_Symptomatic,Glucocorticoid/ACTH,Systemic glucocorticoid
+Disease::MONDO:0008383,rheumatoid arthritis,DrugBank::DB01401,Choline magnesium trisalicylate,choline magnesium trisalicylate,DRUGBANK,B_AntiInflammatory_or_Symptomatic,NSAID/Salicylate,Salicylate NSAID
+Disease::MONDO:0008383,rheumatoid arthritis,DrugBank::DB01600,Tiaprofenic acid,2-(5-benzyl-2-thienyl)propionsäure,DRUGBANK,B_AntiInflammatory_or_Symptomatic,NSAID/Salicylate,NSAID
+Disease::MONDO:0008383,rheumatoid arthritis,DrugBank::DB01611,Hydroxychloroquine,2-(n-(4-(7-chlor-4-chinolylamino)-4-methylbutyl)ethylamino)ethanol,DRUGBANK,A_DiseaseModifying_or_PrimarySpecific,DMARD/Biologic/DMT,Antimalarial immunomodulator DMARD
+Disease::MONDO:0008383,rheumatoid arthritis,DrugBank::DB09276,Sodium aurothiomalate,sodium aurothiomalate,DRUGBANK,A_DiseaseModifying_or_PrimarySpecific,DMARD/Biologic/DMT,Injectable gold salt DMARD
+Disease::MONDO:0008383,rheumatoid arthritis,DrugBank::DB14539,Hydrocortisone acetate,cortisol 21-acetate,DRUGBANK,B_AntiInflammatory_or_Symptomatic,Glucocorticoid/ACTH,Glucocorticoid ester
+Disease::MONDO:0011849,psoriatic arthritis,DrugBank::DB00005,Etanercept,recombinant human tnf,DRUGBANK,A_DiseaseModifying_or_PrimarySpecific,DMARD/Biologic/DMT,TNF-alpha inhibitor biologic
+Disease::MONDO:0011849,psoriatic arthritis,DrugBank::DB00051,Adalimumab,adalimumab-adaz,DRUGBANK,A_DiseaseModifying_or_PrimarySpecific,DMARD/Biologic/DMT,TNF-alpha inhibitor biologic
+Disease::MONDO:0011849,psoriatic arthritis,DrugBank::DB00065,Infliximab,"immunoglobulin g (human-mouse monoclonal ca2 heavy chain anti-human tumor necrosis factor), disulfide with human-mouse monoclonal ca2 light chain, dimer",DRUGBANK,A_DiseaseModifying_or_PrimarySpecific,DMARD/Biologic/DMT,TNF-alpha inhibitor biologic
+Disease::MONDO:0011849,psoriatic arthritis,DrugBank::DB00297,Bupivacaine,(±)-bupivacaine,DRUGBANK,C_Complication_or_Adjunct,Complication/Adjunct,Local anesthetic (intra-articular / procedural analgesia)
+Disease::MONDO:0011849,psoriatic arthritis,DrugBank::DB00443,Betamethasone,bétaméthasone,DRUGBANK+Hetionet,B_AntiInflammatory_or_Symptomatic,Glucocorticoid/ACTH,Systemic glucocorticoid
+Disease::MONDO:0011849,psoriatic arthritis,DrugBank::DB00563,Methotrexate,methotrexatum,Hetionet,A_DiseaseModifying_or_PrimarySpecific,DMARD/Biologic/DMT,Antimetabolite conventional DMARD
+Disease::MONDO:0011849,psoriatic arthritis,DrugBank::DB00620,Triamcinolone,"9α-fluoro-11β,16α,17α,21-tetrahydroxypregna-1,4-diene-3,20-dione",DRUGBANK+Hetionet,B_AntiInflammatory_or_Symptomatic,Glucocorticoid/ACTH,Systemic glucocorticoid
+Disease::MONDO:0011849,psoriatic arthritis,DrugBank::DB00635,Prednisone,dehydrocortisone,DRUGBANK+Hetionet,B_AntiInflammatory_or_Symptomatic,Glucocorticoid/ACTH,Systemic glucocorticoid
+Disease::MONDO:0011849,psoriatic arthritis,DrugBank::DB00741,Hydrocortisone,17-hydroxycorticosterone,DRUGBANK,B_AntiInflammatory_or_Symptomatic,Glucocorticoid/ACTH,Systemic glucocorticoid
+Disease::MONDO:0011849,psoriatic arthritis,DrugBank::DB00860,Prednisolone,delta(1)-dehydrocortisol,DRUGBANK+Hetionet,B_AntiInflammatory_or_Symptomatic,Glucocorticoid/ACTH,Systemic glucocorticoid
+Disease::MONDO:0011849,psoriatic arthritis,DrugBank::DB00959,Methylprednisolone,"6α-methyl-11β,17α,21-triol-1,4-pregnadiene-3,20-dione",DRUGBANK+Hetionet,B_AntiInflammatory_or_Symptomatic,Glucocorticoid/ACTH,Systemic glucocorticoid
+Disease::MONDO:0011849,psoriatic arthritis,DrugBank::DB00995,Auranofin,"2,3,4,6-tetra-o-acetyl-1-thio-beta-d-glucopyranosato-s (triethylphosphine)gold",Hetionet,A_DiseaseModifying_or_PrimarySpecific,DMARD/Biologic/DMT,Oral gold salt DMARD
+Disease::MONDO:0011849,psoriatic arthritis,DrugBank::DB01234,Dexamethasone,16alpha-methyl-9alpha-fluoro-1-dehydrocortisol,Hetionet,B_AntiInflammatory_or_Symptomatic,Glucocorticoid/ACTH,Systemic glucocorticoid
+Disease::MONDO:0011849,psoriatic arthritis,DrugBank::DB01284,Cosyntropin (Tetracosactide),tetracosactide,DRUGBANK,B_AntiInflammatory_or_Symptomatic,Glucocorticoid/ACTH,ACTH analog
+Disease::MONDO:0011849,psoriatic arthritis,DrugBank::DB01285,Corticotropin,corticotrophin,DRUGBANK,B_AntiInflammatory_or_Symptomatic,Glucocorticoid/ACTH,Adrenocorticotropic hormone
+Disease::MONDO:0011849,psoriatic arthritis,DrugBank::DB01380,Cortisone acetate,cortisone 21-acetate,DRUGBANK,B_AntiInflammatory_or_Symptomatic,Glucocorticoid/ACTH,Systemic glucocorticoid
+Disease::MONDO:0011849,psoriatic arthritis,DrugBank::DB05676,Apremilast,apremilast,DRUGBANK,A_DiseaseModifying_or_PrimarySpecific,DMARD/Biologic/DMT,PDE4 inhibitor (targeted synthetic DMARD)
+Disease::MONDO:0011849,psoriatic arthritis,DrugBank::DB05679,Ustekinumab,ustekinumab-auub,DRUGBANK,A_DiseaseModifying_or_PrimarySpecific,DMARD/Biologic/DMT,IL-12/23 inhibitor biologic
+Disease::MONDO:0011849,psoriatic arthritis,DrugBank::DB06674,Golimumab,golimumab,DRUGBANK,A_DiseaseModifying_or_PrimarySpecific,DMARD/Biologic/DMT,TNF-alpha inhibitor biologic
+Disease::MONDO:0011849,psoriatic arthritis,DrugBank::DB08904,Certolizumab pegol,certolizumab pegol,DRUGBANK,A_DiseaseModifying_or_PrimarySpecific,DMARD/Biologic/DMT,TNF-alpha inhibitor biologic
+Disease::MONDO:0011849,psoriatic arthritis,DrugBank::DB09029,Secukinumab,secukinumab,DRUGBANK,A_DiseaseModifying_or_PrimarySpecific,DMARD/Biologic/DMT,IL-17A inhibitor biologic
+Disease::MONDO:0011849,psoriatic arthritis,DrugBank::DB09276,Sodium aurothiomalate,sodium aurothiomalate,DRUGBANK,A_DiseaseModifying_or_PrimarySpecific,DMARD/Biologic/DMT,Injectable gold salt DMARD

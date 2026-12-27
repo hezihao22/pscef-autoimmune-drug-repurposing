@@ -2,8 +2,8 @@ cff-version: 1.2.0
 message: "Please cite this software when using the PSCEF implementation or reproducibility materials."
 type: software
 title: "PSCEF for Autoimmune Drug Repurposing"
-version: 1.0.0
-date-released: 2026-09-28
+version: 1.1.0
+date-released: 2026-12-27
 repository-code: "https://github.com/hezihao22/pscef-autoimmune-drug-repurposing"
 authors:
   - family-names: Lang

@@ -1,0 +1,7 @@
+disease,disease_name,total_candidates,P_d_total,query_candidates_k1,query_positives_k1,query_candidates_k3,query_positives_k3,query_candidates_k5,query_positives_k5
+Disease::MONDO:0005147,type 1 diabetes mellitus,4477,9,4475,8,4471,6,4467,4
+Disease::MONDO:0005301,multiple sclerosis,4477,17,4475,16,4471,14,4467,12
+Disease::MONDO:0005306,ankylosing spondylitis,4477,28,4475,27,4471,25,4467,23
+Disease::MONDO:0007915,systemic lupus erythematosus,4477,19,4475,18,4471,16,4467,14
+Disease::MONDO:0008383,rheumatoid arthritis,4477,49,4475,48,4471,46,4467,44
+Disease::MONDO:0011849,psoriatic arthritis,4477,22,4475,21,4471,19,4467,17
